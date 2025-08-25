@@ -1,0 +1,173 @@
+body {
+    padding: 0px;
+    margin: 0px;
+}
+
+header .navbar {
+    width: 95%;
+    margin: auto;
+}
+
+header .navbar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    text-transform: lowercase;
+    font-family: "Montserrat", sans-serif;
+}
+
+header .navbar-nav .nav-link {
+    font-size: 13px;
+    font-family: "Montserrat", sans-serif;
+    color: grey;
+    font-weight: 500;
+}
+
+header .navbar-nav .nav-link:hover {
+    font-size: 13px;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+    font-weight: 600;
+}
+
+.dropdown-menu .dropdown-item span {
+    font-size: 13px; 
+    color: grey;
+    margin-left: 5px; 
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: white;
+    color: black;
+}
+
+.dropdown-menu .dropdown-item span:hover {
+    color: black;
+}
+
+header .d-flex .nav-link {
+    text-decoration: none;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+header .d-flex .btn {
+    border-radius: 13px;
+    border: 2px solid black;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    background-color: white;
+}
+
+main {
+    margin-top: 40px;
+}
+
+.banner-content {
+    margin-top: 70px;
+}
+
+.banner-content h1 {
+    font-size: 75px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    
+}
+
+.banner-content p {
+    font-size: 20px;
+    color: grey;
+    margin-bottom: 40px;
+}
+
+.banner-content a {
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 10px 20px 10px 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    background-color: black;
+    font-weight: 600; 
+}
+
+.banner-content a:hover {
+    background-color: white;
+    color: black;
+    border: 2px solid;
+}
+
+.brand-logo {
+    margin-top: 60px;
+}
+
+.brand-logo img {
+    padding: 10px;
+    width: 100px;
+}
+
+.banner-image-1 img {
+    width: 400px;
+}
+
+
+
+
+
+
+
+
+/* Responsiveness */
+@media (max-width: 992px) {
+    .banner-image-1 {
+        display: none;
+    }
+
+    .banner-image-2 img {
+        width: 100%;
+    }
+
+    .banner-content h1 {
+        text-align: center;
+        font-size: 40px;
+    }
+
+    .banner-content p {
+        text-align: center;
+    }
+
+    .banner-content a {
+       margin-left: 27%;
+    }
+    
+    .brand-logo img {
+        width: 80px;
+        margin-left: 10px;
+    }
+
+
+}
+
+@media (min-width: 993px) {
+    .banner-image-2 {
+        display: none;
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
